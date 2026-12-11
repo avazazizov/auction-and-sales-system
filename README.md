@@ -2,8 +2,6 @@
 
 A desktop auction platform built with C# (Windows Forms) and PostgreSQL. Users list items for auction, others place bids in real time, and when the timer runs out the highest bid wins automatically. Items can also be purchased instantly at an optional **Buy Now** price.
 
-![Catalog](docs/screenshots/catalog.png)
-
 ---
 
 ## Features
@@ -26,18 +24,6 @@ A desktop auction platform built with C# (Windows Forms) and PostgreSQL. Users l
 - **Anti-sniping:** a bid placed in the last 2 minutes extends the auction by 2 minutes
 - Concurrent bids are handled with a **transaction + `SELECT ... FOR UPDATE`** row lock
 - High-DPI support (125% / 150% display scaling)
-
----
-
-## Screenshots
-
-| Login | Lot page |
-|---|---|
-| ![Login](docs/screenshots/login.png) | ![Lot](docs/screenshots/lot.png) |
-
-| Create lot | Admin panel |
-|---|---|
-| ![Create lot](docs/screenshots/create-lot.png) | ![Admin](docs/screenshots/admin.png) |
 
 ---
 
